@@ -1,0 +1,25 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/ApryseLayerTest/CopilotIndices/17.14.1091.29919
+/.vs/ApryseLayerTest/FileContentIndex
+/.vs/ApryseLayerTest/v17
+/.vs/ApryseReadOnly/CopilotIndices/17.14.1091.29919
+/.vs/ApryseReadOnly/FileContentIndex
+/.vs/ApryseTest/FileContentIndex
+/.vs/ApryseTest/v17
+/.vs/VSWorkspaceState.json
+/.vs/slnx.sqlite
+/.vs/ApryseLayerTest.vbproj.dtbcache.json
+/.vs/ApryseTest.vbproj.dtbcache.json
+/bin
+/obj
+/packages
+/.vs/ApryseReadOnly/v17
+/.vs/ApryseReadOnly/config
+/.vs/ApryseLayerTest/config
+/.vs/ApryseTest/config
+/.vs
+/Webviewerv11_4/doc
+/Webviewerv11_4/samples
